@@ -102,10 +102,10 @@ This work is now available as a preprint: [*Water status shapes responses to ult
 Both projects explore how mosses evolved to survive in exposed habitats and how they manage it today.
 
 <figure>
-  <a href="IMAGE.jpg">
+  <a href="jenna_UV_.jpg">
     <img src="IMAGE.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
   </a>
-  <figcaption>Caption goes here.</figcaption>
+  <figcaption>Jenna presents her second talk.</figcaption>
 </figure>
 
 There was plenty to learn beyond our own presentations, too.
@@ -113,12 +113,6 @@ CrustNet training sessions brought together more than 100 participants to share 
 Restoration sessions covered approaches such as growing biocrust carpets, transplanting crusts, and using microbial inocula.
 The conference also featured a “Biocrust and Art” program and an initiative to get an International Biocrust Society started.
 
-<figure>
-  <a href="IMAGE.jpg">
-    <img src="IMAGE.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
-  </a>
-  <figcaption>Caption goes here.</figcaption>
-</figure>
 
 The [conference excursions](https://biocrust6.meeting666.com/field-trip-routes) gave the crew a chance to explore Qinling Science Park and Louguantai Forest Park in the Qinling Mountains.
 Temperate and subtropical zones meet in this mountain range, making it a particularly interesting place to look at biodiversity and conservation.
@@ -135,7 +129,7 @@ Pandas and monkeys were highlights of the excursion, and the crew took plenty of
   <a href="kiwifarmsqinlinmountains.jpg">
     <img src="kiwifarmsqinlinmountains.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
   </a>
-  <figcaption>The Qinlin Mountains.</figcaption>
+  <figcaption>The Qinling Mountains.</figcaption>
 </figure>
 
 Back in Yangling, the group joined a guided tour of Northwest A&F University’s Expo Park, visiting museums devoted to zoology, entomology, and Chinese agriculture.
@@ -164,10 +158,10 @@ Fresh vegetables and spicy, warming meals were highlights, and invitations to di
 Getting to know people over food was part of the fun of spending a week together in Yangling.
 
 <figure>
-  <a href="IMAGE.jpg">
-    <img src="IMAGE.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
+  <a href="food.jpg">
+    <img src="food.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
   </a>
-  <figcaption>Caption goes here.</figcaption>
+  <figcaption>Our last dinner before heading home, BIOCRUST treated us so well!.</figcaption>
 </figure>
 
 Congratulations to Abbey, Michael, Paris, and Joshua on sharing their research at Biocrust6!
