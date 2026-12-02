@@ -43,7 +43,7 @@ From alpine snowbanks to California deserts, the MEEP presentations covered a lo
 
 <figure>
   <a href="conv_center.jpg">
-    <img src="conv_center_.jpg" alt="" style="width: 600px; max-width: 100%; height: auto;">
+    <img src="conv_center.jpg" alt="" style="width: 600px; max-width: 100%; height: auto;">
   </a>
   <figcaption>First day at Biocrust! At the Yangling International Hotel and Convention Center.</figcaption>
 </figure>
