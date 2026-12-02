@@ -42,10 +42,10 @@ Jenna gave two talks and served as session chair on day 1.
 From alpine snowbanks to California deserts, the MEEP presentations covered a lot of ground and, in true MEEP fashion, a lot of *Syntrichia*!
 
 <figure>
-  <a href="IMAGE.jpg">
-    <img src="IMAGE.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
+  <a href="conv_center.jpg">
+    <img src="conv_center_.jpg" alt="" style="width: 600px; max-width: 100%; height: auto;">
   </a>
-  <figcaption>Caption goes here.</figcaption>
+  <figcaption>First day at Biocrust! At the Yangling International Hotel and Convention Center.</figcaption>
 </figure>
 
 Michael presented *“Surviving under snow: a physiological and microenvironmental analysis of the alpine moss Syntrichia norvegica.”*
@@ -102,8 +102,8 @@ This work is now available as a preprint: [*Water status shapes responses to ult
 Both projects explore how mosses evolved to survive in exposed habitats and how they manage it today.
 
 <figure>
-  <a href="jenna_UV_.jpg">
-    <img src="IMAGE.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
+  <a href="jenna_UV.jpg">
+    <img src="jenna_UV.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
   </a>
   <figcaption>Jenna presents her second talk.</figcaption>
 </figure>
@@ -136,8 +136,8 @@ Back in Yangling, the group joined a guided tour of Northwest A&F University’s
 Paris especially liked an artwork made from the wings of butterfly specimens.
 
 <figure>
-  <a href="entomology_michael_.jpg">
-    <img src="entomology_michael_.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
+  <a href="entomology_michael.jpg">
+    <img src="entomology_michael.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
   </a>
   <figcaption>Michael viewing an entomology artpiece.</figcaption>
 </figure>
@@ -167,7 +167,7 @@ Getting to know people over food was part of the fun of spending a week together
 Congratulations to Abbey, Michael, Paris, and Joshua on sharing their research at Biocrust6!
 And thank you to the organizers and our hosts at Northwest A&F University for a week of science, exploration, and hospitality.
 
-
+<br>
 
 
 
