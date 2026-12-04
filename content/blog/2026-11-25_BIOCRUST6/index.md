@@ -15,8 +15,8 @@ Five members of the MEEP Lab headed to Yangling, Shaanxi, China, for the [Sixth 
 PI [**Jenna Ekwealor**](../../../author/jenna-t.-b.-ekwealor/), graduate students [**Paris Hendershot**](../../../author/paris-hendershot/), [**Michael Collins**](../../../author/michael-collins/), and [**Joshua Harris**](../../../author/joshua-harris/), and NSF RaMP post-baccalaureate researcher [**Abbey Schedler**](../../../author/abbey-schedler/) spent the week sharing their work, meeting researchers from around the world, and getting to know the region.
 
 <figure>
-  <a href="squad.jpg">
-    <img src="squad.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
+  <a href="featured.jpg">
+    <img src="featured.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
   </a>
   <figcaption>MEEP Lab members posing for a group photo at the conference.</figcaption>
 </figure>
