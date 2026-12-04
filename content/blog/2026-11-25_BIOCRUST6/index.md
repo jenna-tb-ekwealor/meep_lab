@@ -1,5 +1,5 @@
 ---
-title: "MEEP in China: a week of biocrust science at Biocrust6"
+title: "MEEP in China: a week of biocrust science at BIOCRUST6"
 summary: "Five lab members shared their research, explored the Qinling Mountains, and joined the international biocrust community in Yangling, China"
 authors:
   - KayleeMacomb
@@ -161,7 +161,7 @@ Getting to know people over food was part of the fun of spending a week together
   <a href="food.jpg">
     <img src="food.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
   </a>
-  <figcaption>Our last dinner before heading home, BIOCRUST treated us so well!.</figcaption>
+  <figcaption>Our last dinner before heading home, BIOCRUST treated us so well!</figcaption>
 </figure>
 
 Congratulations to Abbey, Michael, Paris, and Joshua on sharing their research at Biocrust6!
