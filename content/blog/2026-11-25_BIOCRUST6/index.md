@@ -16,7 +16,7 @@ PI [**Jenna Ekwealor**](../../../author/jenna-t.-b.-ekwealor/), graduate student
 
 <figure>
   <a href="village.jpeg">
-    <img src="featured.jpg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
+    <img src="village.jpeg" alt="Describe the photo here" style="width: 600px; max-width: 100%; height: auto;">
   </a>
   <figcaption>MEEP Lab members walking in a Chinese village with host Prof. Yunge Zhao.</figcaption>
 </figure>
